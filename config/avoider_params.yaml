@@ -1,0 +1,6 @@
+obstacle_avoider:
+  ros__parameters:
+    safe_distance: 0.5
+    clear_distance: 0.8
+    linear_speed: 0.15
+    angular_speed: 0.8
