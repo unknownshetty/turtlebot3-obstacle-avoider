@@ -2,7 +2,9 @@
 
 An autonomous obstacle-avoiding robot. A Python ROS 2 node reads LiDAR data from a simulated TurtleBot3 in Gazebo and drives it around obstacles without human control.
 
-![Demo](docs/demo.png)
+## Demo
+
+[▶ Watch the demo video](demo.mp4)
 
 ## Features
 
